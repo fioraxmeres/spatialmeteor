@@ -31,18 +31,41 @@ void count_multiples() {
     (void)count;
 }
 
+void xor_checksum() {
+    int values[4] = {12, 7, 25, 40};
+    int checksum = 0;
+    for (int i = 0; i < 4; ++i) checksum ^= values[i];
+    (void)checksum;
+}
+
+void least_multiple() {
+    int a = 6, b = 8;
+    int x = a, y = b;
+    while (y != 0) {
+        int t = x % y;
+        x = y;
+        y = t;
+    }
+    int lcm = a / x * b;
+    (void)lcm;
+}
+
 extern "C" int sable_meadow();
-extern "C" void serene_crescent();
-extern "C" void verdant_hollow();
-extern "C" void sable_summit();
+extern "C" void golden_spruce();
+extern "C" void still_grove();
+extern "C" void frost_harbor();
+extern "C" void cobalt_quartz();
 
 int main() {
     cube_value();
     swap_values();
     reverse_text();
     count_multiples();
-    serene_crescent();
-    verdant_hollow();
-    sable_summit();
+    xor_checksum();
+    least_multiple();
+    golden_spruce();
+    still_grove();
+    frost_harbor();
+    cobalt_quartz();
     return sable_meadow();
 }
