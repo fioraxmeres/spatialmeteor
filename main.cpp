@@ -1,12 +1,6 @@
 #include <string>
 #include <vector>
 
-void cube_value() {
-    int x = 7;
-    int cube = x * x * x;
-    (void)cube;
-}
-
 void swap_values() {
     int a = 5, b = 11;
     int tmp = a;
@@ -21,14 +15,6 @@ void reverse_text() {
     std::string rev;
     for (std::size_t i = text.size(); i > 0; --i) rev += text[i - 1];
     (void)rev;
-}
-
-void count_multiples() {
-    int count = 0;
-    for (int i = 1; i <= 100; ++i) {
-        if (i % 7 == 0) count += 1;
-    }
-    (void)count;
 }
 
 void xor_checksum() {
@@ -51,21 +37,17 @@ void least_multiple() {
 }
 
 extern "C" int sable_meadow();
-extern "C" void golden_spruce();
-extern "C" void still_grove();
-extern "C" void frost_harbor();
-extern "C" void cobalt_quartz();
+extern "C" void gentle_quartz();
+extern "C" void amber_cove();
+extern "C" void quiet_marble();
 
 int main() {
-    cube_value();
     swap_values();
     reverse_text();
-    count_multiples();
     xor_checksum();
     least_multiple();
-    golden_spruce();
-    still_grove();
-    frost_harbor();
-    cobalt_quartz();
+    gentle_quartz();
+    amber_cove();
+    quiet_marble();
     return sable_meadow();
 }
